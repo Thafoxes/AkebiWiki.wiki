@@ -151,6 +151,9 @@ A video guide can be seen in here:   [Hotswap Json files](https://youtu.be/SMZlI
    1. Just follow my setting, you will be fine!
 ## 6. Some chests doesnt solve for me!
    1. Auto loot/chests doesn't solve 100% of the puzzle, only 80% of the puzzle. Especially the **sequence puzzle** chests!
+## 7. I got internet issue on Akebi but my internet is working! 
+![Alt text](image-58.png) 
+   1. Try use VPN, recomend WARP vpn or change DNS to 1.1.1.1
 
 
 
