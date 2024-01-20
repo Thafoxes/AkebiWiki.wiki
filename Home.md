@@ -8,3 +8,4 @@ Join for more tuts and updates!
 
 # Afk auto loot setup
 [Setup for AFK auto loot](https://github.com/Thafoxes/Json_Integration/wiki/AFK-Auto-Loot)
+dasdad
