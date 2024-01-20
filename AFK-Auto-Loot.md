@@ -6,6 +6,8 @@ This post is to understand how to setup AFK auto loot using Akebi.
 
 # Manual auto loot/ farm using Akebi setting
 
+#### If you do not wish to proceed too many setup and you want to do it manually, just follow the setting below and walk around.
+
  Open menu using ```F1``` or ```FN + F1``` if your key is default
    1. Turn on the following setup
       1. Godmode, Noclip (optional, if you want to fly around farming. Please set hotkey to toggle on off because some items cannot be collected with noclip on!) <br> ![Alt text](image-54.png) ![Alt text](image-56.png)
