@@ -31,7 +31,7 @@
 
 ## 7. The CR3, CR4 ,CR5 next to the chest distance in the show info window. What does it means?
 ![Alt text](image-59.png)
-* rarity of the chests, higher the rarer
+* rarity of the chests, the higher the rarer
 
 # Special thanks 
 
