@@ -9,7 +9,10 @@ Join for more tuts and updates!
 感谢 XUN_CI/巡刺awa 的翻译贡献
 
 # First time setup for akebi
-[Setup for akebi](https://github.com/Thafoxes/Json_Integration/wiki/First-time-setting-akebi)
+[Setup for akebi](https://github.com/Thafoxes/AkebiWiki/wiki/First-time-setting-akebi)
 
 # Afk auto loot setup
-[Setup for AFK auto loot](https://github.com/Thafoxes/Json_Integration/wiki/AFK-Auto-Loot)
+[Setup for AFK auto loot](https://github.com/Thafoxes/AkebiWiki/wiki/AFK-Auto-Loot)
+
+#Frequent questions about Akebi
+[Qna](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions)
