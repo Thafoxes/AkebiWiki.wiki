@@ -29,6 +29,10 @@
 ![Alt text](image-55.png)
 * Restart the game, is means there's an update for the software.
 
+## 7. The CR3, CR4 ,CR5 next to the chest distance in the show info window. What does it means?
+![Alt text](image-59.png)
+* rarity of the chests, higher the rarer
+
 # Special thanks 
 
 Special thanks to this creator who made this manual so I can update and refer here <br>
