@@ -14,5 +14,6 @@ Join for more tuts and updates!
 # Afk auto loot setup
 [Setup for AFK auto loot](https://github.com/Thafoxes/AkebiWiki/wiki/AFK-Auto-Loot)
 
-#Frequent questions about Akebi
-[Qna](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions)
+# Frequent questions about Akebi
+
+[Qna for Akebi](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions)
