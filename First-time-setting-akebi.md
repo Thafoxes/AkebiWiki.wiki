@@ -79,7 +79,7 @@ After you made purchase from reseller or official website. You should get downlo
 ## 3. I need to use RIVA Tuner in MSI afterburner software
    1.  Enable Use Microsoft Detours API Hooking as shown in the screenshot below: <br> ![Alt text](image-33.png)
 
-4. ## How to import setting config to Akebi in 4.3 version
+## 4.  How to import setting config to Akebi in 4.3 version
 
 [How to migrate setting to Akebi](https://youtu.be/67IHjLXErjc)
 > [!TIP]
@@ -90,6 +90,18 @@ After you made purchase from reseller or official website. You should get downlo
 >Example for the content in the setting cfg file:
 > ![Example](image-15.png)
 > 
+
+## 5. How should I make exception to Akebi?
+
+You should make exception to whole folder instead of the exe.
+
+The exe after setup will change its name.
+
+Example in Windows Defender: click the folder and select whole `Akebi` folder<br>
+![Alt text](image-65.png)
+
+
+
 
 # Troubleshooting Game crashed after launching Akebi midway
 
