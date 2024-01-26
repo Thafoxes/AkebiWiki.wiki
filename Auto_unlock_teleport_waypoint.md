@@ -25,6 +25,6 @@ This video is a reference about how to unlock all Big teleport waypoint in an in
 
 ![Alt text](image-63.png)
 
-Use delay 5 seconds as default and you can go do your stuff!
+Use delay 5 seconds as default and you can go do your stuff! <br>
 ![Alt text](image-64.png)
 
