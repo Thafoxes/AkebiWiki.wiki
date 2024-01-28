@@ -17,6 +17,14 @@
 
 ## 5. I got bug issue/suggestion, where can I submit it?
    [Report or give suggestion here](https://github.com/Akebi-Private/Akebi-Issue-Tracker/issues) <br>
+
+>[!TIP]
+>   If you know what the reason might be, then report the error [Here](https://github.com/Akebi-Private/Akebi-Issue-Tracker/issues)
+>
+>  Don’t forget to make a video of how you cause this error several times in a row (without splicing together video fragments)
+>
+ >  p.s if you want this bug to be fixed (or you can continue to tolerate and not wait for further fixes)
+
    Please in your title state `[Bug]` if you found bug or you got suggestion to send `[Suggestion]` follow by the title you want to state. <br>
    Example: ``[Bug] Akebi godmode not working in Akebi``  <br>
    Contents please explain what stuff you want to report/suggest follow by image/video you gathered. 
@@ -24,6 +32,12 @@
      * You can reproduce it? Record it.
      * Can't reproduce it? State clearly when, how... Unless is random
    > If this is a bug, better record a video that you can reproduce it and upload to youtube and make it unlisted (for your safety) then send link to the github.
+
+If you know what the reason might be, then report the error [Here](https://github.com/Akebi-Private/Akebi-Issue-Tracker/issues)
+
+Don’t forget to make a video of how you cause this error several times in a row (without splicing together video fragments)
+
+p.s if you want this bug to be fixed (or you can continue to tolerate and not wait for further fixes)
 
 ## 6. (Akebi update in progress or finished issue) The console shows this, what do I do?
 ![Alt text](image-55.png)
