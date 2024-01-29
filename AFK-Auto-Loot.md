@@ -4,6 +4,19 @@ This post is to understand how to setup AFK auto loot using Akebi.
 
 > You can refer to my video here: [Youtube video](https://youtu.be/KIGe44NMjRc)
 
+
+# Notice
+
+**I won't be assisting setup in this thread, I have posted guide and videos and setup for you guys to follow it should be easy.**
+
+**If you guys still dont understand, please do not use it. Is complicated and required lots of tweaking in teleport delays. After all these duplicate posts with other function but still doesn't understand.**
+
+**Some chests that required solving puzzle may not work!**
+
+**The teleport files starting 4.3 will not longer update unless the original author continue or someone take over the project. (Owner quit, server raided by Hoyoverse)**
+
+
+
 # Manual auto loot/ farm using Akebi setting
 
 #### If you do not wish to proceed too many setup and you want to do it manually, just follow the setting below and walk around.
@@ -157,15 +170,6 @@ A video guide can be seen in here:   [Hotswap Json files](https://youtu.be/SMZlI
 
 
 
-# Notice
-
-**I won't be assisting setup in this thread, I have posted guide and videos and setup for you guys to follow it should be easy.**
-
-**If you guys still dont understand, please do not use it. Is complicated and required lots of tweaking in teleport delays. After all these duplicate posts with other function but still doesn't understand.**
-
-**Some chests that required solving puzzle may not work!**
-
-**The teleport files starting 4.3 will not longer update unless the original author continue or someone take over the project. (Owner quit, server raided by Hoyoverse)**
 
 
 
