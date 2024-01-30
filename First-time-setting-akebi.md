@@ -17,6 +17,9 @@ Dm them or make purchase from their website
 
 After you made purchase from reseller or official website. You should get download link and license key. If not ask your respective reseller/seller.
 
+Remember to tie your key to akebi bots!
+Tutorial here:  [Akebi license bot](https://github.com/Thafoxes/AkebiWiki/wiki/Akebi-license-bot)
+
 # Video how to setup Akebi 4.3 and above
 
 [How to setup for the first time](https://www.youtube.com/watch?v=v01MIKl9_8E)
