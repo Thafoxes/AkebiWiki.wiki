@@ -47,6 +47,10 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 ![Alt text](image-59.png)
 * rarity of the chests, the higher the rarer
 
+## 8. Why does my ESP only shows line but not alot of info?
+![Alt text](image-66.png)
+
+* On the `enabled(?)` there is a wrench icon, click it and select the showing parts.
 # Special thanks 
 
 Special thanks to this creator who made this manual so I can update and refer here <br>

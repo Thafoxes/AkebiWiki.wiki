@@ -7,12 +7,12 @@ This post is to understand how to setup AFK auto loot using Akebi.
 
 # Notice
 
-**I won't be assisting setup in this thread, I have posted guide and videos and setup for you guys to follow it should be easy.**
+**I won't be assisting setup in this thread, I have posted guide and videos and setup for you guys to follow it. It should be easy.**
 
-**If you guys still dont understand, please do not use it. Is complicated and required lots of tweaking in teleport delays. After all these duplicate posts with other function but still doesn't understand.**
+**If you guys still dont understand, please do not use it. Is complicated and required lots of tweaking in teleport delays.**
 
 ## Don't understand english? Not my issue 
-**But I don't understand english! Stop! It is not my responsible for not understanding english. Use translation or find someone to help you setup. I don't think they would help you setup one folder after another folder for different case and setting. Even I don't help setting up depends on my mood.**
+**But I don't understand english! Stop! It is not my responsible for not understanding english. Use translation or find someone else to help you setup. I don't think they would help you setup for different case and setting. I don't even help setting up unless I'm in mood.**
 
 >[!WARNING]
 > **Some chests that required solving puzzle may not work!**
