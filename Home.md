@@ -1,7 +1,12 @@
 Welcome to the Akebi wiki!
 
 My Discord channel: https://discord.gg/kokabibbt
+
 Join for more tuts and updates!
+
+>[!IMPORTANT]
+>PLEASE CHECK THE FREQUENT QUESTIONS ABOUT AKEBI TO KNOW MORE ABOUT THE PRODUCT!
+
 
 # Chinese language version 中文版教程
 [Chinese manual and wiki for Akebi; 中文安装教程，请点击这里](https://c1m21jrvvi4.feishu.cn/docx/KhfvdaiB1oZ0F7xEXFycNq8jnqf?from=from_copylink)
@@ -11,8 +16,8 @@ Join for more tuts and updates!
 # First time setup for akebi
 [Setup for akebi](https://github.com/Thafoxes/AkebiWiki/wiki/First-time-setting-akebi)
 
-# Afk auto loot setup
-[Setup for AFK auto loot](https://github.com/Thafoxes/AkebiWiki/wiki/AFK-Auto-Loot)
+# Auto loot setup
+[Setup for auto loot](https://github.com/Thafoxes/AkebiWiki/wiki/AFK-Auto-Loot)
 
 # Frequent questions about Akebi
 

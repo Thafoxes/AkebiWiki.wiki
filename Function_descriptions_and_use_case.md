@@ -1,0 +1,71 @@
+# Akebi Functions Lists and Use Case
+
+This page is mainly document most of the function I use in Akebi.
+
+>[!WARNING]
+>The function may change over the version, if the developers thinks that they have better way to bypass or implement the function. The function selection might change. So keep in mind that this page might not be updated to latest feature.
+
+## Skipping Story/Quest Fast
+
+This function is to skip story quest fast. It does not do it automatically. As far as I know, there are no auto function to clear quest itself. Don't be lazy and press a few button.
+
+You can check the showcase here: https://youtu.be/elC7gZJB2BA
+>[!IMPORTANT]
+>Some story are really good, especially hangout events and main quests. 
+>
+> Please go through it and read their story unless you have watch the whole story before.
+>
+> Other story are just boring asf without va .
+
+
+>[!WARNING]
+>Although there are not official confirmed ban record using this function, but there is still a risk of getting ban by using it too long or clearing quests too fast.
+>
+> Please if possible use hotkey mode it skip unecessary/ boring dialogs. Skip 2-3 quests a day instead of 10-15 quests a day.
+
+### Setup for the function
+* Quest teleport <br>![alt text](image-70.png)
+* Fast Dialog <br> ![alt text](image-71.png) <br> Optional: Use hotkey mode to skip those story you think is boring. <br> Skip cutscene, Skip tutorial page. I rarely use Game cutscene as it cause black image bug.
+* Have hotkey set for auto talk as well. <br> ![alt text](image-72.png)
+  > Optional: 
+  > Have `godmode` + `Multihit attack` on for fightning enemies
+  > Use `No clip` if the distance is close and unable to teleport!
+  
+
+## Auto dungeon
+
+**As for version 4.4 Akebi early stages, the function itself is buggy. I might update once is stable**
+
+**An alternative way is to manually play but use kill aura. You can refer here:** <br>
+
+Showcase video how I use can refer here: https://youtu.be/3ombGAcXWdQ
+
+My setting: <br>
+Enable it in Setting tab: ⚠️⚠️⚠️⚠️ WARNING USE IT AT YOUR OWN RISK! ⚠️⚠️⚠️⚠️
+ ![alt text](image-6.png) 
+ <br>
+ ![alt text](image-7.png)
+ <br>
+ Noclip <br>
+ ![alt text](image-73.png)
+
+ To play it:
+ * You just manually activate the domain. 
+ * Let the magic do its work while you walk to the tree and claim the stuff.
+ * In this case `Yelan, Ayaka, and Mona` are the best one to manuver around fast.
+
+## Spawn Object
+
+Basically is a function to spawn model that you will usually go and redeem something.
+![alt text](image-74.png)
+
+What I prefer:
+* Alchemy ![alt text](image-75.png)
+* NPC: Katerine <br> ![alt text](image-76.png)
+
+Once you set what you want to spawn, press the hotkey to spawn:
+![alt text](image-77.png)
+
+>[!TIP]
+> Spawn your object near ascending area so you can interact all of them.
+> ![alt text](image-78.png)

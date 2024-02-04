@@ -49,6 +49,8 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 
 ## 8. Why does my ESP only shows line but not alot of info?
 ![Alt text](image-66.png)
+* On the `enabled(?)` there is a wrench icon, click it and select the showing parts.
+
 
 ## 9. How do I change game path in Akebi?
 * 4.3 version, there is not alternate solution except try open one by one using notepad.
@@ -56,7 +58,10 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 * The content inside should look like this:
 * ![alt text](image-68.png)
 
-* On the `enabled(?)` there is a wrench icon, click it and select the showing parts.
+## 10. How do I update Akebi manually?
+* Replace the exe only! DO NOT DELETE THE WHOLE FOLDER. (DON'T COMPLAIN THAT YOUR SETTING IS ALWAYS GONE AFTER UPDATE, YOU HAVE DELETE OTHER FILES THAT SAVE YOUR CONFIG!)
+* ![alt text](image-69.png)
+
 # Special thanks 
 
 Special thanks to this creator who made this manual so I can update and refer here <br>
