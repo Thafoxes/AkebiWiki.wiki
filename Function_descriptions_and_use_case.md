@@ -75,7 +75,7 @@ Once you set what you want to spawn, press the hotkey to spawn:
 
 This section covers what function I normally use on abyss. [As recorded in version 4.4]
 
-This video is a showcase how I clear by abyss video: 
+This video is a showcase how I clear by abyss video: https://youtu.be/c7sTwRxAAxE
 
 >[!CAUTION]
 > Please close all unecessary functions that are not useful in Abyss!
@@ -98,6 +98,17 @@ Other that are not shown are optional but prefered to close:
 ![alt text](image-81.png)
 ![alt text](image-83.png)
 
+
+## How to Auto AFK unlock teleport wapoint?
+
+>[!IMPORTANT]
+> Some teleport waypoints and domain that are locked/ hidden on the map will not be automatically unlocked.
+> You still have to unlock it maunually.
+>
+
+A showcase video here: https://youtu.be/MZjviM3Jv5s
+
+**More will add here**
 
 ## How to play Akebi with controller?
 
