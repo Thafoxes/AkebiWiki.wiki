@@ -50,6 +50,12 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 ## 8. Why does my ESP only shows line but not alot of info?
 ![Alt text](image-66.png)
 
+## 9. How do I change game path in Akebi?
+* 4.3 version, there is not alternate solution except try open one by one using notepad.
+* ![alt text](image-67.png)
+* The content inside should look like this:
+* ![alt text](image-68.png)
+
 * On the `enabled(?)` there is a wrench icon, click it and select the showing parts.
 # Special thanks 
 
