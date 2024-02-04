@@ -69,3 +69,48 @@ Once you set what you want to spawn, press the hotkey to spawn:
 >[!TIP]
 > Spawn your object near ascending area so you can interact all of them.
 > ![alt text](image-78.png)
+>
+
+## How to use it in abyss?
+
+This section covers what function I normally use on abyss. [As recorded in version 4.4]
+
+This video is a showcase how I clear by abyss video: 
+
+>[!CAUTION]
+> Please close all unecessary functions that are not useful in Abyss!
+>
+> Auto puzzle, Challenge, Destroy, etc. (TURN OFF)
+>
+> ESP, Visual functions are okay. (OPTIONAL)
+>
+> You can clear it all the way according to your AR level, overly limit to your AR level may lead to ban. I don't know, but Hoyolab and public can sees the stats. No one can do 12-3 Full star in AR 25, even AR 45 doesn't achieve that high.
+> 
+
+My setting:
+
+🟢 Enabled for abyss, 🟡 Optional/ does not effect much, 🔴 TURN OFF AT ALL COST ( YOU ARE WARNED)
+
+Other that are not shown are optional but prefered to close:
+
+![alt text](image-82.png)
+![alt text](image-80.png)
+![alt text](image-81.png)
+![alt text](image-83.png)
+
+
+## How to play Akebi with controller?
+
+Well basically is simple, setup the function u want to use.
+
+Go to setting, change keyboard layout to controller layout.
+
+![alt text](image-84.png)
+
+**Not recomended, you have to use keyboard and mouse to change/enable function until you're tired of it and use keyboard eventally**
+
+
+## Enable peeking
+I think I do not need any explaination for this. Just refer to this image:
+
+![alt text](image-85.png)

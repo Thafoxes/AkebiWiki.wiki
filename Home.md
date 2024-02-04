@@ -6,6 +6,8 @@ Join for more tuts and updates!
 
 >[!IMPORTANT]
 >PLEASE CHECK THE FREQUENT QUESTIONS ABOUT AKEBI TO KNOW MORE ABOUT THE PRODUCT!
+>
+> If you think my manual is useful, consider share it to other people who ask similar question where they can find it at here.
 
 
 # Chinese language version 中文版教程
