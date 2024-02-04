@@ -24,3 +24,7 @@ Join for more tuts and updates!
 # Frequent questions about Akebi
 
 [Qna for Akebi](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions)
+
+# Function list and use case
+
+[Function list and use case](https://github.com/Thafoxes/AkebiWiki/wiki/Function-descriptions-and-use-case)
