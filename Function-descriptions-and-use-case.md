@@ -136,7 +136,7 @@ This is for manually unlock teleport waypoint. You can use noclip to fly around 
 
 Distance should be okay to go to maximum. If you want to be safe, just drag it to 50% of the scale. 
 
-More info you can read this : [Auto unlock teleport waypoint](Auto_unlock_teleport_waypoint.md#unlock-all-teleport-waypoints)
+More info you can read this : [Auto unlock teleport waypoint](https://github.com/Thafoxes/AkebiWiki/wiki/Auto_unlock_teleport_waypoint)
 
 ## How to play Akebi with controller?
 
