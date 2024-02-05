@@ -75,8 +75,11 @@ Once you set what you want to spawn, press the hotkey to spawn:
 
 This section covers what function I normally use on abyss. [As recorded in version 4.4]
 
-This video is a showcase how I clear by abyss video: https://youtu.be/c7sTwRxAAxE
+This video is a showcase how I clear by abyss video: 
 
+https://youtu.be/c7sTwRxAAxE
+
+ [Abyss showcase](https://youtu.be/pNPSNDQnpIg?si=pYk6XxFqPTzsGEpp)
 >[!CAUTION]
 > Please close all unecessary functions that are not useful in Abyss!
 >
@@ -91,19 +94,31 @@ My setting:
 
 🟢 Enabled for abyss, 🟡 Optional/ does not effect much, 🔴 TURN OFF AT ALL COST ( YOU ARE WARNED)
 
-Other that are not shown are optional but prefered to close:
+Other that are not shown are optional but preferred to close:
 
 ![alt text](image-82.png)
 ![alt text](image-80.png)
 ![alt text](image-81.png)
 ![alt text](image-83.png)
 
+List of function I normally use:
 
-## How to Auto AFK unlock teleport wapoint?
+1. Mob vacuum
+   1. Instant vacuum
+   2. range 120m ~
+   3. All mobs except NPC and pets
+2. Multiply attack
+   1. Always crit
+   2. multiplier 10-20
+   3. (one punch mode not really useful if you are dealing with high AR monsters with low AR character, it might crash your game)
+   4. Auto weak spot
+3. God mode
+
+## How to Auto AFK unlock teleport waypoint?
 
 >[!IMPORTANT]
 > Some teleport waypoints and domain that are locked/ hidden on the map will not be automatically unlocked.
-> You still have to unlock it maunually.
+> You still have to unlock it manually.
 >
 
 A showcase video here: https://youtu.be/MZjviM3Jv5s
@@ -118,10 +133,10 @@ Go to setting, change keyboard layout to controller layout.
 
 ![alt text](image-84.png)
 
-**Not recomended, you have to use keyboard and mouse to change/enable function until you're tired of it and use keyboard eventally**
+**Not recommended, you have to use keyboard and mouse to change/enable function until you're tired of it and use keyboard eventually**
 
 
 ## Enable peeking
-I think I do not need any explaination for this. Just refer to this image:
+I think I do not need any explanation for this. Just refer to this image:
 
 ![alt text](image-85.png)
