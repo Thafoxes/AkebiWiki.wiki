@@ -108,6 +108,14 @@ Other that are not shown are optional but prefered to close:
 
 A showcase video here: https://youtu.be/MZjviM3Jv5s
 
+### Unlock teleport tower for whole map
+
+
+### Afk unlock teleport waypoints
+>[!WARNING]
+>Do not set delay below 2000 (right click the edit by entering the values).
+>I do not know what will happen but 2000 (2 seconds are already sufficient to unlock all in time)
+
 **More will add here**
 
 ## How to play Akebi with controller?
