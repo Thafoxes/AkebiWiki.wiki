@@ -131,7 +131,12 @@ A showcase video here: https://youtu.be/MZjviM3Jv5s
 >Do not set delay below 2000 (right click the edit by entering the values).
 >I do not know what will happen but 2000 (2 seconds are already sufficient to unlock all in time)
 
-**More will add here**
+![Alt text](image-60.png)
+This is for manually unlock teleport waypoint. You can use noclip to fly around the map to get unlock.
+
+Distance should be okay to go to maximum. If you want to be safe, just drag it to 50% of the scale. 
+
+More info you can read this : [Auto unlock teleport waypoint](Auto_unlock_teleport_waypoint.md#unlock-all-teleport-waypoints)
 
 ## How to play Akebi with controller?
 
