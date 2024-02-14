@@ -44,7 +44,10 @@ This post is to understand how to setup AFK auto loot using Akebi.
          1. ![Alt text](image-4.png) 
       7. Mob Vacuum
          1. ![Alt text](image-5.png)
-      8. **Kill aura. Optional but requires manual hit enemy.**
+      8. Interactive map, to show the location on the minimap.
+         1. To open it refer here [How to open Interactive map](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions#3-how-to-open--show-interactive-map-settings)
+         2. ![alt text](image-86.png)
+      9.  **Kill aura. Optional but requires manual hit enemy.**
          1. ![Alt text](image-6.png)
          2. Damage under 50% of the slide bar is enough. ![Alt text](image-7.png)
 

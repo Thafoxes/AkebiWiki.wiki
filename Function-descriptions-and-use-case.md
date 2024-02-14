@@ -34,7 +34,9 @@ You can check the showcase here: https://youtu.be/elC7gZJB2BA
 
 ## Auto dungeon
 
-**As for version 4.4 Akebi early stages, the function itself is buggy. I might update once is stable**
+Video guide how to use here: https://youtu.be/3ombGAcXWdQ
+
+Make sure you have enough resins or condensed resins or it will not work!
 
 **An alternative way is to manually play but use kill aura. You can refer here:** <br>
 
