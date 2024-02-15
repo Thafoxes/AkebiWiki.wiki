@@ -302,7 +302,7 @@ If you are not sure whether you have collected, do not mark it.
 >[!WARNING]
 > Interactive map does not record previous collected items that are not enable/used this product before.
 >
-> Best to use it with `ESP` for better guide, please refer section `ESP`.
+> Best to use it with `ESP` for better guide, please refer section `ESP`. [ESP Section](https://github.com/Thafoxes/AkebiWiki/wiki/Function-descriptions-and-use-case#esp-best-setting)
 >
 
 ## Interactive map to show only certain characters materials
