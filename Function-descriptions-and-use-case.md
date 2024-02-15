@@ -155,3 +155,169 @@ Go to setting, change keyboard layout to controller layout.
 I think I do not need any explanation for this. Just refer to this image:
 
 ![alt text](image-85.png)
+
+## Map teleport
+
+Map teleport allows you to teleport area where it is far away from teleport waypoint/domain. 
+
+>[!WARNING]
+> Due to some issue, some area will not teleport automatically. You will have to click any teleport waypoint in order to get teleport to the area you want to go.
+>
+> Area I tested required manually teleport to teleport waypoint in order to get into the place I want:
+> * Fishing spot
+> * Towns (Fortaine)
+>
+> ### Some precaution for teleport safety:
+> 
+> Leave a bit delay (like wait a few seconds) before teleporting to another place.
+> This apply to Quest teleport as well.
+> 
+
+You can find it in `Teleport` tab
+
+![alt text](image-87.png)
+
+You can change your hotkey by pressing the `keyboard` icon
+![alt text](image-88.png)
+
+![alt text](image-89.png)
+
+1. Enable the function
+2. Hold the teleport key
+3. Left click anywhere in the map.
+4. walla 
+5. You might need to use teleport waypoint (any) if you did not teleport instantly to get the place you want to go.
+
+# Quest teleport
+
+Quest teleport is a funciton useful for clear quest fast and farm primogems!
+All you have to do is to enable it and click the hotkey `QuestTpkey` to teleport.
+
+![alt text](image-90.png)
+
+>[!WARNING]
+> Not all pc can handle fast render depending on how far you are from the quest position.
+> 
+> `Fast teleportation` is not recomend to use in most of the cases.
+>
+> As far as I know I use normal teleport most of the cases and it feels more comfortable for me to use it in the long run.
+>
+> * Some quests might not work using Quests teleport 
+> ![alt text](image-91.png)
+>
+> * `Map teleport` will be a alternative way to use it. Read here: [Map teleport](#map-teleport)
+>
+
+# Oculi teleport and Chests teleports
+
+As the title mentioned, teleport objects around you in range of `300 meter` (as game limitation)
+
+![alt text](image-92.png)
+
+>[!IMPORTANT]
+> Use this with `ESP` for better guide. ![alt text](image-93.png)
+>
+> Use this function with `Show info window` in Setting. ![alt text](image-94.png)
+>
+> You can use it as guide to look around your surrounding.
+>
+> Optional but highly recomended: Use auto loot to get the `Oculi` automatically (except Puzzle ones) ![alt text](image-95.png)
+
+
+# ESP best setting
+
+ESP helps to guide you where you should be going (Puzzle place, Chests, Oculi, etc)
+
+When you first enable, open the wrench icon to show the name and distance of every object. 
+![alt text](image-96.png)
+
+Range max as game limitation.
+
+
+You may change the colour of the lines/guide as you want
+
+![alt text](image-97.png)
+
+![alt text](image-98.png)
+
+>[!TIP]
+> Use it with interactive map.
+>
+> Pair with the one you want to farm
+>
+> How to open interactive map, please refer to [Frequently asked questions](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions#3-how-to-open--show-interactive-map-settings)
+>
+>  On interactive map:
+> 
+> ![alt text](image-99.png)
+>
+> On ESP POV: 
+> ![alt text](image-100.png)
+>
+
+# Interactive map setting and issue 
+
+We will be discussing Interactive map setup and issue in this section. This is similar to the interactive website where you are using it as reference to find area for farming.
+
+99% of you guys will use it for:
+
+* Farming characters
+* Exploration until 100%
+
+Note:
+
+If not any reasons, please save your `Save complete points` setting as in `account`
+
+![alt text](image-101.png)
+
+>[!IMPORTANT]
+> When game/ Akebi update, do not remove the files. Replace the exe(application) only!
+> Removing other files will lead to interactive save files lost!
+>
+> ![alt text](image-103.png)
+>
+> Have `manual completing key` set for certain icon puzzle to mark it manually!
+>
+> ![alt text](image-104.png)
+>
+> If you have issue marking it close, try set the `Point finding range` Higher as my setting suggested below:
+> 
+> ![alt text](image-106.png)
+>
+
+Stuff that required `Hotkey` to mark it as complete manually!
+* Puzzle 
+* Guide
+* Time trial challenge
+
+These are the ones interactive map could not help you auto mark it! Please try your best to spam hit `manual completing key`
+
+
+The number on the Interactive map are referring to how many you have collected in the game (Recorded by the account!)
+
+![alt text](image-105.png)
+
+If you are not sure whether you have collected, do not mark it.
+
+>[!WARNING]
+> Interactive map does not record previous collected items that are not enable/used this product before.
+>
+> Best to use it with `ESP` for better guide, please refer section `ESP`.
+>
+
+## Interactive map to show only certain characters materials
+
+You want to farm a specific character but you are lazy to check one by one?
+
+Use this:
+
+![alt text](image-107.png)
+
+Result:
+
+![alt text](image-108.png)
+
+For better farming method, use `ESP` to navigate the exact position.
+`Auto loot` to pickup around you.
+
+
