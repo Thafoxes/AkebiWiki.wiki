@@ -320,4 +320,6 @@ Result:
 For better farming method, use `ESP` to navigate the exact position.
 `Auto loot` to pickup around you.
 
+A showcase on how I use it for character farming here: https://youtu.be/9Ha3ONXDIok?si=YSnbZgr0NI_9gkR- 
+
 
