@@ -71,7 +71,7 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 
 1. Can I use it in Coop?
    1. Yes you can but if you do not want people to see you playing obvious, especially `Mob Vacuum` turn it off.
-   2. There is no guarantee you do not get ban from getting reported by players.
+   2. There is no guarantee getting free from ban by getting reported.
 
 # Special thanks 
 
