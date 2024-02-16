@@ -67,6 +67,12 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 * So if your key expired on 1 Jan and script update is on 5 Jan. It will add from 1 Jan + day they compensate. <br> So that your key expires on 6 Jan. 
 * If your key is still active, such as 10 Jan expires and time compensate for 5 days. You get added to 15 Jan.
 
+# Akebi frequent questions
+
+1. Can I use it in Coop?
+   1. Yes you can but if you do not want people to see you playing obvious, especially `Mob Vacuum` turn it off.
+   2. There is no guarantee you do not get ban from getting reported by players.
+
 # Special thanks 
 
 Special thanks to this creator who made this manual so I can update and refer here <br>
