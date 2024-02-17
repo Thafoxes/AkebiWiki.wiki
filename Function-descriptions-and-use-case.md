@@ -323,3 +323,30 @@ For better farming method, use `ESP` to navigate the exact position.
 A showcase on how I use it for character farming here: https://youtu.be/9Ha3ONXDIok?si=YSnbZgr0NI_9gkR- 
 
 
+# Profile changer for different accounts
+
+Profile changer is a function where you wish you change your configuration for different accounts or scenario.
+
+Ie: farming account, Main account, pilot account, coop events
+
+![alt text](image-109.png)
+
+To change the profile, on the top right corner select the head icon.
+
+![alt text](image-110.png)3
+
+you can set the profile configuration to show accoding to your `game name`, `UID`, `nickname`
+
+Add a new profile by clicking the Add button, then click the `tick` icon to load the profile.
+
+![alt text](image-111.png)
+
+>[!IMPORTANT]
+>When you load it, the profile change to default setting like you used to set it.
+
+
+![alt text](image-112.png)
+
+Use the `chain` icon to tie up your account to the profile.
+
+
