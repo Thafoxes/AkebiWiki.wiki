@@ -67,6 +67,12 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 * So if your key expired on 1 Jan and script update is on 5 Jan. It will add from 1 Jan + day they compensate. <br> So that your key expires on 6 Jan. 
 * If your key is still active, such as 10 Jan expires and time compensate for 5 days. You get added to 15 Jan.
 
+## 12. How to adjust slider value to exact value?
+* Right click the adjuster
+* Fill in the value you want
+* ![alt text](image-113.png)
+* ![alt text](image-114.png)
+
 # Akebi frequent questions
 
 1. Can I use it in Coop?
