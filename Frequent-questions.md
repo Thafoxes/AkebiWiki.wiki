@@ -78,6 +78,9 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 1. Can I use it in Coop?
    1. Yes you can but if you do not want people to see you playing obvious, especially `Mob Vacuum` turn it off.
    2. There is no guarantee getting free from ban by getting reported.
+2. How to set hotkeys?
+   1. In the hotkeys tab, find the function you want to set hotkeys. Click then press the keyboard key to apply it.
+   2. Additionally, you can go to each function top right corner. ![alt text](image-115.png)
 
 # Special thanks 
 
