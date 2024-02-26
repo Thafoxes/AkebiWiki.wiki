@@ -344,9 +344,22 @@ Add a new profile by clicking the Add button, then click the `tick` icon to load
 >[!IMPORTANT]
 >When you load it, the profile change to default setting like you used to set it.
 
-
 ![alt text](image-112.png)
 
 Use the `chain` icon to tie up your account to the profile.
+
+# Skin modifier Akebi
+
+Skin modifier is a skin that is paid or locked in Genshin Impact. You can bypass it and apply it to yourself.
+
+>[!NOTE]
+> This only apply to one character and visible to you only.
+> In coop, the other player will not be able to see your paid skin!
+
+You can find it in `Visual` Tab.
+
+Check this video here: 
+
+https://youtu.be/VXRJIG5lITg
 
 

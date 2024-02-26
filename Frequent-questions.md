@@ -81,6 +81,8 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 2. How to set hotkeys?
    1. In the hotkeys tab, find the function you want to set hotkeys. Click then press the keyboard key to apply it.
    2. Additionally, you can go to each function top right corner. ![alt text](image-115.png)
+3. How do you use Skin modifier?
+   1. https://youtu.be/VXRJIG5lITg 
 
 # Special thanks 
 
