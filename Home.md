@@ -10,6 +10,14 @@ Join for more tuts and updates!
 > If you think my manual is useful, consider share it to other people who ask similar question where they can find it at here.
 >
 > Close the function that you will not be using it after to minimise the crash. 
+>
+
+
+# First time setting to turn on in Akebi
+
+For newcomers, enable this `show info window` so the next time you when you launch the cheat and wait in the Main menu door. If windows appear that means is loaded successfully.
+
+![alt text](image-117.png)
 
 
 # Chinese language version 中文版教程

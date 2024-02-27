@@ -362,4 +362,27 @@ Check this video here:
 
 https://youtu.be/VXRJIG5lITg
 
+# Game Speed
+
+As the name suggest, speed up the game. (Does not recomend, use this as your last solution)
+
+Always have your hotkey on! Do not turn it off!
+
+![alt text](image-116.png)
+
+>[!CAUTION]
+> This function not useful as it will often cause your game disconnect.
+> 
+> Use this as your Last solution! 
+>
+> There are alternative way to speedup the functions you want:
+>
+> * Fast dialog
+> * Noclip
+> * Auto function such as:
+>     * Auto dungeon
+>     * Auto cook
+>     * Auto loot
+> 
+
 
