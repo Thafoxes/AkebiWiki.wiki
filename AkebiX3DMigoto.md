@@ -3,6 +3,7 @@
 >[!IMPORTANT]
 > * Starting from 4.3, putting Migoto 3D into the `genshin impact game` folder will not work and it will show Error `31-4302` <br>
 > * There's a chance 3DMigoto will not work in your machine and after a few driver/windows update it will work again. (That's my case it work suddenly)
+> * If it doesn't work then it will not work/
 
 ## Download link
 

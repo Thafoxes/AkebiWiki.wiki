@@ -4,6 +4,11 @@ If you haven't buy one, buy it from:
 
 [Akebi Official discord server](https://discord.gg/akebi)
 
+>[!WARNING]
+> Cheat may not work for insider program or beta version. 
+> 
+> Will work in Windows 10 & 11 64 bit.
+
 ### CHEAT IS NOT FREE , DON'T ASK YOU PEASANTS 🤡
 
 Verify yourself here:
@@ -103,6 +108,11 @@ The exe after setup will change its name.
 Example in Windows Defender: click the folder and select whole `Akebi` folder<br>
 ![Alt text](image-65.png)
 
+## 6. My application says injector failed. Please restart your device
+
+Close background appplication.
+I found out that CE, WeMod 3rd party cheat might conflict with the injector.
+Have VPN off/on to check.
 
 
 
