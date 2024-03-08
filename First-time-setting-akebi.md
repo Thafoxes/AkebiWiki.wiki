@@ -8,6 +8,10 @@ If you haven't buy one, buy it from:
 > Cheat may not work for insider program or beta version. 
 > 
 > Will work in Windows 10 & 11 64 bit.
+>
+> Look how to revert back to stable windows version:
+>
+> https://youtu.be/mvXOiTHR-iI?si=o2uZ2ZWhPHgNtOaI
 
 ### CHEAT IS NOT FREE , DON'T ASK YOU PEASANTS 🤡
 
