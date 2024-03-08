@@ -75,11 +75,11 @@ p.s if you want this bug to be fixed (or you can continue to tolerate and not wa
 
 
 ## 13. Error at hooking API ''LoadStringA'' Dumping first 32 bytes: 48 8B C4 48 89 58 08
-Open cmd as administrator 
-Type in sfc /scannow
-Wait for the scan to finish 
-After it is finished, type in DISM /Online /Clean-up /RestoreHealth
-Restart your PC
+* Open cmd as administrator 
+* Type in sfc /scannow
+* Wait for the scan to finish 
+* After it is finished, type in DISM /Online /Clean-up /RestoreHealth
+* Restart your PC
 
 # Akebi frequent questions
 
