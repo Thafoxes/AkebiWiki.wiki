@@ -48,6 +48,8 @@ This post is to understand how to setup AFK auto loot using Akebi.
          1. To open it refer here [How to open Interactive map](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions#3-how-to-open--show-interactive-map-settings)
          2. ![alt text](image-86.png)
       9.  **Kill aura. Optional but requires manual hit enemy.**
+         
+         You may use Status Aura as alternative https://youtu.be/g9Flrennizk
          1. ![Alt text](image-6.png)
          2. Damage under 50% of the slide bar is enough. ![Alt text](image-7.png)
 
