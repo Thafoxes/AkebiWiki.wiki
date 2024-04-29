@@ -118,6 +118,11 @@ Close background appplication.
 I found out that CE, WeMod 3rd party cheat might conflict with the injector.
 Have VPN off/on to check.
 
+## 7. Error 6: The handle is invalid
+![Handle is invalid](image-118.png)
+
+Change your WINDOWS account to aministrative, don't use other account with have no total Admin rights.
+
 
 
 # Troubleshooting Game crashed after launching Akebi midway
@@ -147,6 +152,8 @@ Have VPN off/on to check.
 >  2. In the folder, press the file path and type `cmd` <br> ![Alt text](image-51.png)
 >  3. use this command line ```curl -O http://akebi-private.com/uploads/AkebiPrivate.zip``` <br> ![Alt text](image-52.png)
 >  4. Check your folder, it should be done...
+
+
 
 
 
