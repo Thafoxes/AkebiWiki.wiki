@@ -57,7 +57,12 @@ This post is to understand how to setup AFK auto loot using Akebi.
 ## Setting configuration download
 
 Even if you are not using it for afk auto loot, using it to walk around open world will also does the same job for you.
-> You can download the configuration from here: [Discord download link](https://cdn.discordapp.com/attachments/1195371190739533874/1195371190856990730/cfg_for_auto_loot.json?ex=65b3bf2c&is=65a14a2c&hm=7f3f29750db28c1e0057ff046260e756e35edf574bf895cb90a7a728814547ff&)
+
+> You can download the configuration from here: [Github Download link](https://github.com/Thafoxes/AkebiWiki/blob/main/My%20cfg%20template%204.6.cfg)
+
+Refer image below to download `Raw files`
+
+![alt text](image-119.png)
 
 ### How to import setting configuration in Akebi 
 [Youtube link](https://youtu.be/67IHjLXErjc)
