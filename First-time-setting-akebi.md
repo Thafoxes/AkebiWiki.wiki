@@ -31,7 +31,7 @@ Tutorial here:  [Akebi license bot](https://github.com/Thafoxes/AkebiWiki/wiki/A
 
 # Video how to setup Akebi 4.3 and above
 
-[How to setup for the first time](https://www.youtube.com/watch?v=v01MIKl9_8E)
+[How to setup for the first time](https://youtu.be/FSX1y7306rw)
 
 [Ways to put keys into Akebi](https://youtu.be/9PUCk59ZJKc)
 
