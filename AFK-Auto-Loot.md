@@ -148,6 +148,11 @@ Download winrar here: [Winrar](https://www.win-rar.com/download.html?&L=0)
    1. ![Alt text](image-12.png)
 2. Remember to turn off auto perform! VERY IMPORTANT
 
+> [!NOTE]
+> You May use Quick TP to solve the Teleport not working issues on some json files.
+> Normal TP might miss some areas.
+
+
 
 > [!CAUTION]
 Remember to turn off auto perform after finished! VERY IMPORTANT
