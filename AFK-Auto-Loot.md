@@ -155,7 +155,7 @@ Download winrar here: [Winrar](https://www.win-rar.com/download.html?&L=0)
 
 
 > [!CAUTION]
-Remember to turn off auto perform after finished! VERY IMPORTANT
+> Remember to turn off auto perform after finished! VERY IMPORTANT
 > 
 
 ### There you go! You made yourself a afk auto loot.
