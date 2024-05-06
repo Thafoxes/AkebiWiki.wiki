@@ -141,8 +141,8 @@ Download winrar here: [Winrar](https://www.win-rar.com/download.html?&L=0)
 3. Enter the game
 4. Once enter the game and ready, click the **auto perform**
    1. ![Alt text](image-10.png)
-   
-> [!INFORMATION]
+
+> [!IMPORTANT]
 >
 > Normal TP starting starting from 4.6 may have issues with skipping teleports!
 >
