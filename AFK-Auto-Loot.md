@@ -146,9 +146,10 @@ Download winrar here: [Winrar](https://www.win-rar.com/download.html?&L=0)
 >
 > Normal TP starting starting from 4.6 may have issues with skipping teleports!
 >
-> Please use `Fast Teleportation` + `Noclip` in the `Player` tab.
+> Please use `Fast Teleportation` in `Teleports` tab + `Noclip` in the `Player` tab.
 > 
 > ![alt text](image-121.png)
+> ![alt text](image-122.png)
 
 5. Adjust to 10 seconds - 17 seconds depends on your internet speed.
   >[!TIP] 
