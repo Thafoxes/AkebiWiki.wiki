@@ -71,6 +71,8 @@ Refer image below to download `Raw files`
 
 ## Json files download from github 
 
+<STRONG> DOWNLOAD BELOW !!! IF YOU CAN CAN'T SEE I DON'T KNOW HOW TO HELP YOU </STRONG>
+
 **Json files Chinese Version:** [Json files Chinese Version](https://github.com/Xcating/Json_Integration "Thank you to these contributors")
  <br>
 
