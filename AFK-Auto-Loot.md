@@ -38,8 +38,10 @@ This post is to understand how to setup AFK auto loot using Akebi.
          3. Auto treasure (all option enable)
          4. Auto filter (all option enable) 
          5. ![Alt text](image-53.png)
-      4. Auto destroy (tick all entity) range max
-      5. Auto puzzle (max range) all option
+      4. Auto destroy (tick all entity) range max  
+         1. ![alt text](image-125.png)
+      5. Auto puzzle (max range) all option 
+         1. ![alt text](image-124.png)
       6. Speed around that figure should be okay
          1. ![Alt text](image-4.png) 
       7. Mob Vacuum
@@ -47,7 +49,11 @@ This post is to understand how to setup AFK auto loot using Akebi.
       8. Interactive map, to show the location on the minimap.
          1. To open it refer here [How to open Interactive map](https://github.com/Thafoxes/AkebiWiki/wiki/Frequent-questions#3-how-to-open--show-interactive-map-settings)
          2. ![alt text](image-86.png)
-      9.  **Kill aura. Optional but requires manual hit enemy.**
+      9.  Auto challenge
+         1.  ![alt text](image-123.png)
+         2.  You may leave off for auto start since it will be annoying if you walk around with it open and it will trigger when you are close. Interact it normally then it will try complete itself.
+         3.  For the range, for completion and start, set it around 50% of the bar only.
+      10. **Kill aura. Optional but requires manual hit enemy.**
          
          You may use Status Aura as alternative https://youtu.be/g9Flrennizk
          1. ![Alt text](image-6.png)
