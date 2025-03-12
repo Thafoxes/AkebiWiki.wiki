@@ -1,5 +1,5 @@
 # Frequent questions and answers
-## 1. Why is Kill Aura disappeared and what do I need to enable to make it appear again in the cheat settings ?
+## 1. Why is most of the features such as Kill Aura disappeared and what do I need to enable to make it appear again in the cheat settings ?
    1. Open the reader menu, go to Settings, scroll down, find the Danger Section and enable it (check the box). ![kill aura](https://2137402813-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FZbKaBGYDYr0igtCwvs4p%2Fuploads%2FlFOzdYYF6LYiX1hDBRge%2Fimage.png?alt=media&token=c0095bc1-ef13-46bd-84e2-cfa16ad6dcac)
    2. Kill aura will be in `world` tab
    3. Disable `Only Hostile/Aggro` if you want to eliminate everyone in range 
